@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background: #050010;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#gameCanvas {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    aspect-ratio: 16/9;
+    /* Pixel-sharp upscale */
+    image-rendering: pixelated;
+    /* Subtle outer glow to ground the canvas in the page */
+    box-shadow:
+        0 0 60px rgba(120, 60, 255, 0.5),
+        0 0 120px rgba(60, 30, 130, 0.3),
+        0 0 200px rgba(30, 10, 80, 0.2);
+    border: 1px solid rgba(140, 80, 255, 0.3);
+    border-radius: 4px;
+}
